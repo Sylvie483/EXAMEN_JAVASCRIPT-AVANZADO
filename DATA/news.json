@@ -1,0 +1,18 @@
+{
+  "Disneyland": {
+    "principales_novedades_2026": [
+      "Disney Adventure World, nuevo studio con zonas más amplias.",
+        "Frozen, el reino de Arendelle.",
+        "Espectáculo, Cascade of Lights en el gran lago central.",
+        "Razpunzel, atracción familiar tipo taza de té.",
+        "Rey León,zona temática inspirada en la película."
+    ]
+  },
+  "Paris": {
+    "principales_eventos_2026":[
+    "Exposicion Art Deco, celebración del centenario del estilo en la Cité de l'Architecture et du Patrimoine (marzo).",
+    "Fashion Week del 23-28 junio y del 28 septiembre al 6 octubre.",
+    "Eventos especiales en Julio:  fuegos artificiales en la Tour Eiffel el día 14 o la aperturas de las plages y sus actividades"      
+    ]  
+  }
+}

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="magazine">
+    <meta name="robots" content="index, follow">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="sylvie">
+    <meta name="keywords" content="magazine web">
+    <meta name="keywords" content="en la actualidad, blog, noticas">
+    <title>MERVEILLE TRAVEL</title>
+    <link rel="icon" href="../ASSETS/fuegos-artificiales.png" type="image/x-icon">
+    <!--EstilosCSS-->
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="nav">
+            <div>
+                <h2>Merveille Travel</h2>
+                <img src="../ASSETS/Gallery/LogomerveilleTravelSL.png" alt="Logo empresa" class="logo">
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html">INDEX</a></li>
+                <li><a href="galeria.html">GALLERY</a></li>
+                <li><a href="presupuesto.html" class="activo">BUGDET</a></li>
+                <li><a href="contacto.html">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="form">
+            <h3>Presupuesto e información de viaje</h3>
+            <p>3 opciones que incluyen alojamiento/avión/traslados. Podrán añadir algún extra o podremos adaptar sus
+                deseos aunque no estén en las opciones básicas.<br>
+                Extras como la "nouvelle cuisine", degustaciones de menús excepcionales en restaurantes de prestigio
+                internacional. Descubrir los secretos de París en monumentos emblemáticos como el "jardin des
+                Tuileries", museos o exposiciones "Louvre". Moda, casas de diseño, tendencias, ¿por qué no? Guerlain nos
+                explicará cómo se hacen sus famosos perfumes como "Shalimar". Tal vez... Disney, donde atracciones tanto
+                para pequeños como para grandes harán vibrar sus sentidos junto a sus personajes. Para más información
+                sobre los circuitos o estancias en París, puede cumplimentar este formulario para ayudarle a decidirse
+                sobre las opciones que le podemos ofrecer.
+            </p>
+        </div>
+        <aside>
+            <form class="formulario">
+                <fieldset>
+                    <h4 class="detalles">Datos personales</h4>
+                    <div class="elementos">
+                        <label for="nombre">Nombre: </label>
+                        <input type="text" id="nombre" placeholder="Escriba su nombre">
+                    </div>
+                    <label for="surname">Apellidos: </label>
+                    <input type="text" id="surname" placeholder="Escriba sus apellidos">
+                    <div>
+                        <label for="correo">Correo Electrónico: </label>
+                        <input type="text" id="correo" placeholder="Escriba su correo">
+                    </div>
+                    <div>
+                        <label for="telefono">Teléfono: </label>
+                        <input type="text" id="telefono" placeholder="Escriba su telefono">
+                    </div>
+                    <h4 class="detalles">Opciones-viaje</h4>
+                    <label id="pack-viaje">**Selecccionar estancia (precio por día)**</label>
+                    <select name="pack" id="producto">
+                        <option value="">--Productos--</option>
+                        <option value="disney:186">Disney (186€)</option>
+                        <option value="paris:285">París (285€)</option>
+                        <option value="Disney-Paris:400">Disney + París (400€)</option>
+                    </select>
+                  
+                    <div class="elementos">
+                        <label id="extras">Extras (precios por día) ----------</label>
+                        <label>
+                            <input type="checkbox" class="extra" value="gastronomia:50">
+                            Gastronomía 50€ </label>
+                        <label>
+                            <input type="checkbox" class="extra" value="guia:80">
+                            Guía- 80€</label>
+                        <label>
+                            <input type="checkbox" class="extra" value="moda:40">
+                            Moda 40€</label>
+                    </div>
+
+                    <label for="plazo" class="plazo">Duración:</label>
+                    <input type="number" id="plazo" min="1" max="30" value= "1" required>
+
+
+                    <div class="elementos">
+                        <p>El descuento se aplicará directamente al total del presupuesto, indicando que 7 días tendrá
+                            un 5% , 15 días 7% y 30 días un 10%.</p>
+                    </div>
+                    <div id="total">Total Presupuesto 0€</div>
+
+                    <h4 class="detalles">Protección de datos</h4>
+                    <div class="privacidad">
+                        <label id="politica">He leído la política de privacidad (página contact)</label>
+                        <input type="checkbox" id="casilla" name="casilla"><br>
+
+                        <button type="submit" class="boton">Enviar</button>
+                        <button type="reset" class="boton">Borrar</button>
+                    </div>
+                </fieldset>
+            </form>
+        </aside>
+
+    </main>
+    <script src="../JS/formulario.js"></script>
+    <footer>
+        <p>© copyright 2025 Merveille Travel S.A.All rights reserved</p>
+
+        <a href="http://www.facebook.com" target="_blank">
+        <img src="../ASSETS/Gallery/facebook.png" alt="facebook"></a>
+
+        <a href="http://www.instagram.com" target="_blank">
+        <img src="../ASSETS/Gallery/instagram.png" alt="instagram"></a>
+
+        <a href="http://www.youtube.com" target="_blank">
+        <img src="../ASSETS/Gallery/youtube.jpg" alt="youtube"></a>
+    </footer>
+
+</body>
+
+</html>
